@@ -1,0 +1,6 @@
+Copyright (c) 2026 Beankid. All rights reserved.
+
+No re-uploading or reusing without permission.
+Third-party parts keep their own licences, see THIRD-PARTY-NOTICES.txt.
+The height map is partly derived from Kerbal Space Program. Those parts belong to its owners and are not covered by this licence.
+Provided as is, with no warranty.
