@@ -8,7 +8,7 @@ Stock Terrain Overhaul is a mod that aims to improve KSP's terrain and heightmap
 
 </div>
 
-<img width="3840" height="2160" alt="1_island_coast" src="https://github.com/user-attachments/assets/c9bb981f-1e3a-47ea-919c-048b90821799" />
+<img width="1920" height="1080" alt="1_island_coast" src="https://github.com/user-attachments/assets/93f46bb7-d573-4e28-910b-df29e3ed1539" />
 
 
 ## Install
@@ -67,10 +67,11 @@ Future stable versions will be open sourced.
 ## Screenshots
 *All screenshots include EVE, Scatterer, Parallax Continued, Waterfall and Restock*
 
-<img width="3840" height="2160" alt="3_snow_slope" src="https://github.com/user-attachments/assets/e4653bd6-8910-4b57-a71e-8fb001f46dc0" />
+<img width="1920" height="1080" alt="3_snow_slope" src="https://github.com/user-attachments/assets/686e518f-d3a9-4658-9bb3-624c7eb51e67" />
 
-<img width="3840" height="2160" alt="01_snow_peak_clouds" src="https://github.com/user-attachments/assets/a5afc40f-6b26-4d0d-a23d-8c9324dcf61d" />
+<img width="1920" height="1080" alt="01_snow_peak_clouds" src="https://github.com/user-attachments/assets/df88682d-ebc4-452f-b25d-f2df966ffc8a" />
 
-<img width="3840" height="2160" alt="03_horns_and_pines" src="https://github.com/user-attachments/assets/4a5f4933-cbbd-44c2-9d35-93e8c718611c" />
+<img width="1920" height="1080" alt="02_island_sunset" src="https://github.com/user-attachments/assets/cfef128b-0b5d-4b05-8bf9-09f9144800a7" />
 
-<img width="3840" height="2160" alt="02_island_sunset" src="https://github.com/user-attachments/assets/14d3c6c8-f72f-4da4-8c24-d7e974897d5a" />
+<img width="1920" height="1080" alt="03_horns_and_pines" src="https://github.com/user-attachments/assets/d7b41b48-f42c-4e11-817b-836c940bca7b" />
+
