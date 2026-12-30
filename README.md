@@ -1,10 +1,15 @@
+<div align="center">
+
 # Stock Terrain Overhaul (Early Access)
 
 Stock Terrain Overhaul is a mod that aims to improve KSP's terrain and heightmap by resculpting it by hand, using erosion tools, and procedural detail algorithms.
 
-<img width="60%" alt="ea1_post_map" src="https://github.com/user-attachments/assets/7fef5400-cb47-4de3-b5b9-4fc2955b35fc" />
+**[Download](../../releases/latest)** · [Patreon](https://www.patreon.com/Beankid) · [YouTube](https://www.youtube.com/@beankid3)
 
-*Currently only applies to the area inside the red line*
+</div>
+
+<img width="3840" height="2160" alt="1_island_coast" src="https://github.com/user-attachments/assets/c9bb981f-1e3a-47ea-919c-048b90821799" />
+
 
 ## Install
 1. Download and unzip `StockTerrainOverhaul-EA1.zip` from [Releases](../../releases/latest)
@@ -59,3 +64,13 @@ Future stable versions will be open sourced.
 
 [YouTube](https://www.youtube.com/@beankid3)
 
+## Screenshots
+*All screenshots include EVE, Scatterer, Parallax Continued, Waterfall and Restock*
+
+<img width="3840" height="2160" alt="3_snow_slope" src="https://github.com/user-attachments/assets/e4653bd6-8910-4b57-a71e-8fb001f46dc0" />
+
+<img width="3840" height="2160" alt="01_snow_peak_clouds" src="https://github.com/user-attachments/assets/a5afc40f-6b26-4d0d-a23d-8c9324dcf61d" />
+
+<img width="3840" height="2160" alt="03_horns_and_pines" src="https://github.com/user-attachments/assets/4a5f4933-cbbd-44c2-9d35-93e8c718611c" />
+
+<img width="3840" height="2160" alt="02_island_sunset" src="https://github.com/user-attachments/assets/14d3c6c8-f72f-4da4-8c24-d7e974897d5a" />
